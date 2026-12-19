@@ -7,23 +7,23 @@ msgstr ""
 "Project-Id-Version: KODI Skins\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"PO-Revision-Date: 2023-01-09 09:15+0000\n"
-"Last-Translator: Kai Sommerfeld <kai.sommerfeld@gmx.com>\n"
+"PO-Revision-Date: 2026-12-19 11:19+0000\n"
+"Last-Translator: enterthedragon <julian@hotmail.de>\n"
 "Language-Team: German <https://kodi.weblate.cloud/projects/kodi-add-ons-skins/skin-unity/de_de/>\n"
 "Language: de_de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.15\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "A material skin for Kodi by Eddage"
-msgstr ""
+msgstr "Ein Material-Design-Skin für Kodi von Eddage"
 
 msgctxt "Addon Description"
 msgid "Unity is an adaptation of Confluence based on a material design."
-msgstr ""
+msgstr "Unity ist eine Anpassung von Confluence auf Basis eines Material-Designs."
 
 msgctxt "Addon Disclaimer"
 msgid "More info on the skin can be found at the Kodi Forums."
@@ -95,7 +95,7 @@ msgstr "Information zur Videoverarbeitung"
 
 msgctxt "#31016"
 msgid "Use Landscape Artwork"
-msgstr ""
+msgstr "Querformat-Artwork verwenden"
 
 msgctxt "#31017"
 msgid "Unavailable"
@@ -151,15 +151,15 @@ msgstr "Information"
 
 msgctxt "#31034"
 msgid "Media Info 2"
-msgstr ""
+msgstr "Medieninfo 2"
 
 msgctxt "#31035"
 msgid "Media Info 3"
-msgstr ""
+msgstr "Medieninfo 3"
 
 msgctxt "#31036"
 msgid "Info 2"
-msgstr ""
+msgstr "Info 2"
 
 msgctxt "#31039"
 msgid "Actions"
@@ -247,11 +247,11 @@ msgstr "Herunterfahren"
 
 msgctxt "#31065"
 msgid "Context"
-msgstr ""
+msgstr "Kontext"
 
 msgctxt "#31066"
 msgid "Show Extra Fanart"
-msgstr ""
+msgstr "Zusätzliche Fanart anzeigen"
 
 msgctxt "#31067"
 msgid "Path"
@@ -271,7 +271,7 @@ msgstr "von"
 
 msgctxt "#31071"
 msgid "current"
-msgstr ""
+msgstr "aktuell"
 
 msgctxt "#31072"
 msgid "Skin"
@@ -279,11 +279,11 @@ msgstr "Skin"
 
 msgctxt "#31073"
 msgid "Debug options"
-msgstr ""
+msgstr "Debug-Optionen"
 
 msgctxt "#31074"
 msgid "Hide debug information"
-msgstr ""
+msgstr "Debug-Informationen ausblenden"
 
 msgctxt "#31075"
 msgid "Reset all Skin Settings"
@@ -303,11 +303,11 @@ msgstr "Zeige \"Pause\" in Bilder-Diaschau"
 
 msgctxt "#31104"
 msgid "Play Trailers in a window (Video Information Dialogue Only)"
-msgstr ""
+msgstr "Trailer in einem Fenster abspielen (nur Video-Infodialog)"
 
 msgctxt "#31105"
 msgid "Mask background to hide submenu under transparent main menu"
-msgstr ""
+msgstr "Hintergrund maskieren, um Untermenü unter transparentem Hauptmenü zu verbergen"
 
 msgctxt "#31106"
 msgid "Miscellaneous options"
@@ -315,7 +315,7 @@ msgstr "Sonstige Einstellungen"
 
 msgctxt "#31107"
 msgid "Hide Flagging read from video filenames (Blu-ray, HD-DVD)"
-msgstr ""
+msgstr "Aus Videodateinamen gelesene Logos ausblenden (Blu-ray, HD-DVD)"
 
 msgctxt "#31108"
 msgid "Hide Main Menu Buttons"
@@ -339,7 +339,7 @@ msgstr "Einstellungen"
 
 msgctxt "#31113"
 msgid "Multi-Image Background Timer:"
-msgstr ""
+msgstr "Timer für Multi-Image-Hintergrund:"
 
 msgctxt "#31114"
 msgid "seconds"
@@ -347,7 +347,7 @@ msgstr "Sekunden"
 
 msgctxt "#31115"
 msgid "Auto-hide the Sub-menu"
-msgstr ""
+msgstr "Untermenü automatisch ausblenden"
 
 msgctxt "#31116"
 msgid "Show Recently added Albums"
@@ -371,7 +371,7 @@ msgstr "Einzelbild"
 
 msgctxt "#31121"
 msgid "Multi-Image"
-msgstr ""
+msgstr "Multi-Image"
 
 msgctxt "#31124"
 msgid "Show Background \"Now Playing\" Video"
@@ -399,11 +399,11 @@ msgstr "Fanart in der Vollbildvisualisierung ausblenden"
 
 msgctxt "#31130"
 msgid "Fanart slideshow (Artist Slideshow add-on)"
-msgstr ""
+msgstr "Fanart-Diashow (Artist-Slideshow-Add-on)"
 
 msgctxt "#31132"
 msgid "Lyrics Add-on"
-msgstr "Songtext-Addon"
+msgstr "Liedtexte-Addon"
 
 msgctxt "#31133"
 msgid "Use submenu as widget"
@@ -436,7 +436,7 @@ msgstr "Einstellungsebene"
 # empty strings from id 31143 to 31177
 msgctxt "#31178"
 msgid "Stop video on back"
-msgstr ""
+msgstr "Video bei „Zurück“ stoppen"
 
 msgctxt "#31179"
 msgid "Always open fullscreen music playback"
@@ -448,7 +448,7 @@ msgstr "Verknüpfungen"
 
 msgctxt "#31201"
 msgid "Experimental"
-msgstr ""
+msgstr "Experimentell"
 
 msgctxt "#31203"
 msgid "Choose Your Song"
@@ -456,7 +456,7 @@ msgstr "Wähle Deinen Song"
 
 msgctxt "#31205"
 msgid "Lyrics Source"
-msgstr "Songtext-Quelle"
+msgstr "Liedtexte-Quelle"
 
 msgctxt "#31206"
 msgid "Found"
@@ -616,11 +616,11 @@ msgstr "Arial-basiert"
 
 msgctxt "#31393"
 msgid "Roboto Bold"
-msgstr ""
+msgstr "Roboto Bold"
 
 msgctxt "#31394"
 msgid "Roboto Black (Boldest)"
-msgstr ""
+msgstr "Roboto Black (Am stärksten)"
 
 msgctxt "#31400"
 msgid "[B]CONFIGURE APPEARANCE SETTINGS[/B][CR][CR]Change the skin · Set language and region · Change file listing options[CR]Set up a screensaver"
@@ -725,7 +725,7 @@ msgstr "Kanaloptionen"
 # empty strings from id 31512 to 31609
 msgctxt "#31610"
 msgid "Artwork Type"
-msgstr ""
+msgstr "Artwork-Typ"
 
 msgctxt "#31611"
 msgid "Poster"
@@ -790,7 +790,7 @@ msgstr "Farbe wählen"
 
 msgctxt "#31920"
 msgid "Colour Picker"
-msgstr ""
+msgstr "Farbwähler"
 
 msgctxt "#31921"
 msgid "Red"
@@ -798,7 +798,7 @@ msgstr "Rot"
 
 msgctxt "#31922"
 msgid "Pink"
-msgstr ""
+msgstr "Pink"
 
 msgctxt "#31923"
 msgid "Purple"
@@ -806,7 +806,7 @@ msgstr "Lila"
 
 msgctxt "#31924"
 msgid "Deep Purple"
-msgstr ""
+msgstr "Dunkelviolett"
 
 msgctxt "#31925"
 msgid "Indigo"
@@ -818,15 +818,15 @@ msgstr "Blau"
 
 msgctxt "#31927"
 msgid "Light Blue"
-msgstr ""
+msgstr "Hellblau"
 
 msgctxt "#31928"
 msgid "Cyan"
-msgstr ""
+msgstr "Cyan"
 
 msgctxt "#31929"
 msgid "Teal"
-msgstr ""
+msgstr "Blaugrün"
 
 msgctxt "#31930"
 msgid "Green"
@@ -834,11 +834,11 @@ msgstr "Grün"
 
 msgctxt "#31931"
 msgid "Light Green"
-msgstr ""
+msgstr "Hellgrün"
 
 msgctxt "#31932"
 msgid "Lime"
-msgstr ""
+msgstr "Limette"
 
 msgctxt "#31933"
 msgid "Yellow"
@@ -854,7 +854,7 @@ msgstr "Orange"
 
 msgctxt "#31936"
 msgid "Deep Orange"
-msgstr ""
+msgstr "Dunkelorange"
 
 msgctxt "#31937"
 msgid "Brown"
@@ -862,7 +862,7 @@ msgstr "Braun"
 
 msgctxt "#31938"
 msgid "Blue Grey"
-msgstr ""
+msgstr "Blaugrau"
 
 msgctxt "#31939"
 msgid "Grey"
